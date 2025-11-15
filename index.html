@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stopwatch App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <header>
+      <h1>Stopwatch</h1>
+      <p class="sub">Start, pause, reset & record laps</p>
+    </header>
+
+    <div class="display">
+      <div class="time" id="time">00:00.00</div>
+      <p id="status">Stopped</p>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="lapBtn">Lap</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <div class="laps" id="laps">
+      <p id="noLaps">No laps yet</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

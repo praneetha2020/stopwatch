@@ -1,0 +1,52 @@
+body{
+  margin:0;
+  background:#0f1724;
+  font-family:Arial;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  color:white;
+}
+
+.card{
+  background:#1e293b;
+  padding:20px;
+  border-radius:12px;
+  width:300px;
+}
+
+.time{
+  font-size:40px;
+  text-align:center;
+  margin:10px 0;
+}
+
+.controls button{
+  width:100%;
+  padding:10px;
+  margin:5px 0;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+#startBtn{background:green;color:white;}
+#pauseBtn{background:orange;color:black;}
+#lapBtn{background:#334155;color:white;}
+#resetBtn{background:red;color:white;}
+
+.laps{
+  margin-top:10px;
+  max-height:150px;
+  overflow-y:auto;
+}
+
+.lap{
+  background:#334155;
+  padding:6px;
+  margin:5px 0;
+  border-radius:5px;
+  display:flex;
+  justify-content:space-between;
+}
